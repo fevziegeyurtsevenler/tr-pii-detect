@@ -28,6 +28,6 @@ ve sürüm numaralandırma [Semantic Versioning](https://semver.org/spec/v2.0.0.
 ### Tasarım kararları
 
 - **Sıfır runtime bağımlılığı** — saf Python, kolay entegrasyon.
-- **Saf regex değil, algoritma doğrulamalı** — yanlış pozitif oranını %90+ azaltır.
+- **Saf regex değil, algoritma doğrulamalı** — yanlış pozitifleri azaltır.
 - **Streaming desteği yok** (henüz) — Guardian SaaS'da var.
 - **KVKK Madde 6 özel nitelikli veri tespiti yok** — Guardian SaaS'a özel.

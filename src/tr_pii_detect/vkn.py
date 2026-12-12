@@ -18,7 +18,7 @@ yorumdaki düzenlenmiş versiyonu).
 
 Yalnızca regex (`\\d{10}`) yetersizdir — telefon, sipariş ID,
 müşteri numarası gibi 10 haneli stringler yanlış pozitif üretir.
-Algoritma doğrulaması yanlış pozitif oranını %90+ düşürür.
+Algoritma doğrulaması yanlış pozitif oranını düşürür.
 """
 from __future__ import annotations
 

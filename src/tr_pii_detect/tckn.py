@@ -11,7 +11,7 @@ NVI (Nüfus ve Vatandaşlık İşleri) tarafından tanımlanan kurallar:
 
 Yalnızca regex eşleşmesi (`\\d{11}`) yetersiz: müşteri ID, sipariş
 numarası, telefon numarası gibi 11 haneli sayılar yanlış pozitif üretir.
-Algoritma doğrulaması yanlış pozitifleri ~%99 azaltır.
+Algoritma doğrulaması yanlış pozitifleri azaltır.
 """
 from __future__ import annotations
 

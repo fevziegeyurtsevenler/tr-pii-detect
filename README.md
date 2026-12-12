@@ -32,7 +32,7 @@ Sadece regex ile PII tespiti **yanlış pozitiflerle doludur**: müşteri ID, si
 - **Kart**: Luhn (mod-10) algoritması
 - **Plaka**: İl kodu 01-81 + Q/W/X harf yasağı
 
-Bu kütüphane her PII tipi için **algoritma doğrulaması yapar**, böylece yanlış pozitifleri %90+ azaltır.
+Bu kütüphane her PII tipi için **algoritma doğrulaması yapar**, böylece yanlış pozitifleri azaltır.
 
 ---
 
@@ -167,14 +167,14 @@ hits[0].meta
 
 ## 📋 Desteklenen PII tipleri
 
-| Tip | Doğrulama | Yanlış pozitif oranı (regex-only → algoritma) |
-|-----|-----------|------------------------------------------------|
-| `tckn` | NVI checksum (10. + 11. hane) | ~95% → <1% |
-| `iban` | ISO 7064 MOD-97 + uzunluk | ~70% → <0.01% |
-| `vkn` | GİB ek-modüler checksum | ~99% → ~%9.8 |
-| `card` | Luhn (mod-10) + 13-19 hane + marka | ~95% → ~10% |
-| `phone` | Format + BTK operatör havuzu (5XX) | ~80% → ~5% |
-| `plate` | İl kodu 01-81 + Q/W/X yasağı + uzunluk | ~60% → <5% |
+| Tip | Doğrulama |
+|-----|-----------|
+| `tckn` | NVI checksum (10. + 11. hane) |
+| `iban` | ISO 7064 MOD-97 + uzunluk |
+| `vkn` | GİB ek-modüler checksum |
+| `card` | Luhn (mod-10) + 13-19 hane + marka |
+| `phone` | Format + BTK operatör havuzu (5XX) |
+| `plate` | İl kodu 01-81 + Q/W/X yasağı + uzunluk |
 
 ---
 
