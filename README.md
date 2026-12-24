@@ -41,7 +41,7 @@ Bu kütüphane her PII tipi için **algoritma doğrulaması yapar**, böylece ya
 ### Kurulum
 
 ```bash
-pip install tr-pii-detect
+pip install git+https://github.com/fevziegeyurtsevenler/tr-pii-detect
 ```
 
 ### Kullanım
